@@ -520,6 +520,37 @@
       "isHero": false
     },
     {
+      "id": "12-days-christmas",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "kicker": "WOD especial · Nadal",
+      "num": "24",
+      "mes": "Desembre",
+      "month": "12",
+      "title": "12 Days of<br><em class=\"serif\">Christmas</em><span class=\"dot\">.</span>",
+      "titleShort": "12 Days of Christmas workout",
+      "lede": "El WOD clàssic de Nadal. Dotze exercicis que s'acumulen com la cançó: cada ronda hi afegeixes el següent.",
+      "pill": "Nadal",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Dia",
+          "v": "Dijous 24 de desembre"
+        },
+        {
+          "k": "Format",
+          "v": "<em>12 Days of Christmas</em> workout"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/class-wod.jpg",
+      "sbSub": "La Mola. · WOD de Nadal",
+      "isHero": false
+    },
+    {
       "id": "winter-games",
       "startDate": "2027-01-16",
       "endDate": "2027-01-16",
@@ -549,6 +580,167 @@
       "media": "assets/wintergames.jpeg",
       "sbSub": "La Mola. · 9:00–17:00h + after",
       "isHero": true
+    },
+    {
+      "id": "fcl-festival-bcn-2027",
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "kicker": "Competició · Exterior",
+      "num": "22–24",
+      "numRng": true,
+      "mes": "Gener",
+      "month": "01",
+      "title": "<em class=\"serif\">FCL Festival</em><br>BCN 2027<span class=\"dot\">.</span>",
+      "titleShort": "FCL Festival BCN 2027",
+      "lede": "Tres dies de competició per equips a la Vall d'Hebron, Barcelona. Inscripcions obertes fins al dilluns 4 de gener.",
+      "pill": "Inscripcions fins 4/1",
+      "pillKind": "exterior",
+      "rows": [
+        {
+          "k": "Dates",
+          "v": "22, 23 i 24 de gener"
+        },
+        {
+          "k": "On",
+          "v": "Olímpics · Vall d'Hebron · Barcelona"
+        },
+        {
+          "k": "Equips",
+          "v": "<em>FFF</em> · <em>MMM</em>"
+        },
+        {
+          "k": "Inscripcions",
+          "v": "Fins al dilluns <em>4 de gener</em>"
+        }
+      ],
+      "media": "assets/evento-costa-brava-fitness-01.jpg",
+      "sbSub": "Vall d'Hebron · Teams FFF / MMM",
+      "isHero": false
+    },
+    {
+      "id": "open-27-1",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "kicker": "CrossFit Open · 2027",
+      "num": "20",
+      "mes": "Febrer",
+      "month": "02",
+      "title": "Open<br><em class=\"serif\">27.1</em><span class=\"dot\">.</span>",
+      "titleShort": "Open 27.1",
+      "lede": "Arrenca l'Open 2027. Primer workout al box, amb tota la comunitat animant.",
+      "pill": "Open",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Workout",
+          "v": "<em>27.1</em>"
+        },
+        {
+          "k": "Dia",
+          "v": "Dissabte 20 de febrer"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/detail-chalk.jpg",
+      "sbSub": "La Mola. · CrossFit Open",
+      "isHero": false
+    },
+    {
+      "id": "open-27-2",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "kicker": "CrossFit Open · 2027",
+      "num": "27",
+      "mes": "Febrer",
+      "month": "02",
+      "title": "Open<br><em class=\"serif\">27.2</em><span class=\"dot\">.</span>",
+      "titleShort": "Open 27.2",
+      "lede": "Segon workout de l'Open 2027 al box, amb tota la comunitat animant.",
+      "pill": "Open",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Workout",
+          "v": "<em>27.2</em>"
+        },
+        {
+          "k": "Dia",
+          "v": "Dissabte 27 de febrer"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/detail-board.jpg",
+      "sbSub": "La Mola. · CrossFit Open",
+      "isHero": false
+    },
+    {
+      "id": "open-27-3",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "kicker": "CrossFit Open · 2027",
+      "num": "6",
+      "mes": "Març",
+      "month": "03",
+      "title": "Open<br><em class=\"serif\">27.3</em><span class=\"dot\">.</span>",
+      "titleShort": "Open 27.3",
+      "lede": "Últim workout de l'Open 2027 al box. Tanquem l'Open amb tota la comunitat animant.",
+      "pill": "Open",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Workout",
+          "v": "<em>27.3</em>"
+        },
+        {
+          "k": "Dia",
+          "v": "Dissabte 6 de març"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/detail-rings.jpg",
+      "sbSub": "La Mola. · CrossFit Open",
+      "isHero": false
+    },
+    {
+      "id": "athx-madrid-2027",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "kicker": "Competició · Exterior",
+      "num": "8–9",
+      "numRng": true,
+      "mes": "Maig",
+      "month": "05",
+      "title": "<em class=\"serif\">ATHX</em><br>Madrid 2027<span class=\"dot\">.</span>",
+      "titleShort": "ATHX Madrid 2027",
+      "lede": "Competició en parelles a IFEMA Madrid. Dos dies de competició.",
+      "pill": "Competició ext.",
+      "pillKind": "exterior",
+      "rows": [
+        {
+          "k": "Dates",
+          "v": "8 i 9 de maig"
+        },
+        {
+          "k": "On",
+          "v": "IFEMA Madrid"
+        },
+        {
+          "k": "Parelles",
+          "v": "<em>MM</em> · <em>FF</em> · <em>FM</em>"
+        }
+      ],
+      "media": "assets/detail-rope.jpg",
+      "sbSub": "IFEMA Madrid · Pairs MM / FF / FM",
+      "isHero": false
     }
   ]
 }
