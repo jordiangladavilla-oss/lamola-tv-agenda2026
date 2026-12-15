@@ -481,6 +481,58 @@
       "isHero": false
     },
     {
+      "id": "advent-challenge",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-24",
+      "kicker": "Repte · Nadal",
+      "num": "1–24",
+      "numRng": true,
+      "mes": "Desembre",
+      "month": "12",
+      "title": "The Advent<br><em class=\"serif\">Challenge</em><span class=\"dot\">.</span>",
+      "titleShort": "The Advent Challenge",
+      "lede": "El repte d'advent del box: de l'1 al 24 de desembre.",
+      "pill": "En curs",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Dates",
+          "v": "De l'1 al 24 de desembre"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/christmas-wod.jpg",
+      "sbSub": "La Mola. · Fins al 24 de desembre",
+      "isHero": false
+    },
+    {
+      "id": "lstrials",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-16",
+      "kicker": "Agenda · Desembre",
+      "num": "14–16",
+      "numRng": true,
+      "mes": "Desembre",
+      "month": "12",
+      "title": "<em class=\"serif\">LSTrials</em><span class=\"dot\">.</span>",
+      "titleShort": "LSTrials",
+      "lede": "LSTrials, del dilluns 14 al dimecres 16 de desembre.",
+      "pill": "Aquesta setmana",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Dates",
+          "v": "14, 15 i 16 de desembre"
+        }
+      ],
+      "media": "assets/class-wod.jpg",
+      "sbSub": "14–16 de desembre",
+      "isHero": false
+    },
+    {
       "id": "sopar-nadal",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
@@ -520,11 +572,38 @@
       "isHero": false
     },
     {
-      "id": "12-days-christmas",
+      "id": "wod-tio",
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "kicker": "WOD especial · Nadal",
       "num": "24",
+      "mes": "Desembre",
+      "month": "12",
+      "title": "WOD del<br><em class=\"serif\">Tió</em><span class=\"dot\">.</span>",
+      "titleShort": "WOD del Tió",
+      "lede": "El WOD de la vigília de Nadal al box, dedicat al Tió.",
+      "pill": "Nadal",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Dia",
+          "v": "Dijous 24 de desembre"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/christmas-wod.jpg",
+      "sbSub": "La Mola. · Vigília de Nadal",
+      "isHero": false
+    },
+    {
+      "id": "12-days-christmas",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "kicker": "WOD especial · Nadal",
+      "num": "25",
       "mes": "Desembre",
       "month": "12",
       "title": "12 Days of<br><em class=\"serif\">Christmas</em><span class=\"dot\">.</span>",
@@ -535,7 +614,7 @@
       "rows": [
         {
           "k": "Dia",
-          "v": "Dijous 24 de desembre"
+          "v": "Divendres 25 de desembre"
         },
         {
           "k": "Format",
@@ -548,6 +627,64 @@
       ],
       "media": "assets/christmas-wod.jpg",
       "sbSub": "La Mola. · WOD de Nadal",
+      "isHero": false
+    },
+    {
+      "id": "mega-wod-canelons",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "kicker": "Mega WOD · Sant Esteve",
+      "num": "26",
+      "mes": "Desembre",
+      "month": "12",
+      "title": "Mega WOD<span class=\"dot\">.</span><br><em class=\"serif\">All I Want Are Canelons</em>",
+      "titleShort": "Mega WOD · All I Want Are Canelons",
+      "lede": "Mega WOD de Sant Esteve al box, abans dels canelons.",
+      "pill": "Mega WOD",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Dia",
+          "v": "Dissabte 26 de desembre"
+        },
+        {
+          "k": "Format",
+          "v": "<em>Mega WOD</em>"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/community-3.jpg",
+      "sbSub": "La Mola. · Sant Esteve",
+      "isHero": false
+    },
+    {
+      "id": "ultim-wod-2026",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "kicker": "WOD especial · Cap d'any",
+      "num": "31",
+      "mes": "Desembre",
+      "month": "12",
+      "title": "L'Últim<br><em class=\"serif\">WOD</em><span class=\"dot\">.</span>",
+      "titleShort": "L'Últim WOD",
+      "lede": "L'últim WOD de l'any al box, per tancar el 2026.",
+      "pill": "Cap d'any",
+      "pillKind": "interior",
+      "rows": [
+        {
+          "k": "Dia",
+          "v": "Dijous 31 de desembre"
+        },
+        {
+          "k": "On",
+          "v": "CrossFit La Mola."
+        }
+      ],
+      "media": "assets/community-5.jpg",
+      "sbSub": "La Mola. · Últim WOD del 2026",
       "isHero": false
     },
     {
