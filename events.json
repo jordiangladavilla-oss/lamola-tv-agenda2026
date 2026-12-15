@@ -512,24 +512,32 @@
       "id": "lstrials",
       "startDate": "2026-12-14",
       "endDate": "2026-12-16",
-      "kicker": "Agenda · Desembre",
+      "kicker": "Competició · Online",
       "num": "14–16",
       "numRng": true,
       "mes": "Desembre",
       "month": "12",
       "title": "<em class=\"serif\">LSTrials</em><span class=\"dot\">.</span>",
       "titleShort": "LSTrials",
-      "lede": "LSTrials, del dilluns 14 al dimecres 16 de desembre.",
-      "pill": "Aquesta setmana",
+      "lede": "Competició online: et graves fent els WODs. Els pots fer al box, del dilluns 14 al dimecres 16 de desembre.",
+      "pill": "Online",
       "pillKind": "interior",
       "rows": [
         {
           "k": "Dates",
           "v": "14, 15 i 16 de desembre"
+        },
+        {
+          "k": "Format",
+          "v": "<em>Online</em> · WODs gravats en vídeo"
+        },
+        {
+          "k": "On",
+          "v": "Els pots fer al box"
         }
       ],
       "media": "assets/upcoming-desembre.png",
-      "sbSub": "14–16 de desembre",
+      "sbSub": "Online · Es pot fer al box",
       "isHero": false
     },
     {
